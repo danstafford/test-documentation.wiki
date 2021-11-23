@@ -54,6 +54,7 @@ How to start the calculator application on Dan's Android phone
 * Create templates for your documentation - for structured and organized info
 * You need XML in modern technical writing
 * DITA (type of XML)
+* Stay away from MS Word - use wiki format
 
 
 ## Topic Types/Information Types
