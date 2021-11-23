@@ -25,3 +25,25 @@ How to start the calculator application on Dan's Android phone
 1. Swipe upwards to view the secondary page of application icons
 1. Locate the calculator icon in the upper right of the screen
 1. Press this icon to start the calculator application
+
+# Section 3 - Github/Markdown
+
+# Section 4 - Style Guide
+
+## Notes
+* Tone of writing, branding, fonts, logos
+* Write concisely
+* Write in simple present https://www.grammarly.com/blog/simple-present/
+* Postive formulations
+* - YES - To do A, then do B
+* - NO - Do not do A if you do not want B
+* Describe actions in chronological order
+* Use Active Voice and Present tense
+* Use a spell checker!
+
+## How to calculate the cost of a $1 sandwich and a $2 coffee
+1. Start the calculator
+2. Press the number "1" on the calculator display screen
+3. Press the plus-sign "+" 
+4. Press the number "2" on the calculator display screen
+5. Now press the equals-sign "=" and these numbers will be added together and displayed on the screen
