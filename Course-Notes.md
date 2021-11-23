@@ -47,3 +47,16 @@ How to start the calculator application on Dan's Android phone
 3. Press the plus-sign "+" 
 4. Press the number "2" on the calculator display screen
 5. Now press the equals-sign "=" and these numbers will be added together and displayed on the screen
+
+# Section 5 - Structured Writing
+
+## Notes
+* Create templates for your documentation - for structured and organized info
+* You need XML in modern technical writing
+* DITA (type of XML)
+
+
+## Topic Types/Information Types
+- concept
+- task
+- reference
