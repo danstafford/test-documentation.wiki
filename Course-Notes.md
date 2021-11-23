@@ -2,7 +2,6 @@ These are the course notes for _Technical Writing: How to Write Software Documen
 
 # Section 1 Notes
 
-
 ## Similar job titles
 * Technical Writer
 * Technical Communicator
@@ -19,3 +18,10 @@ These are the course notes for _Technical Writing: How to Write Software Documen
 2. Task Oriented
 	- Instructions on how to accomplish a complicated task
 	- This is what software documentation is
+
+# Section 2 Notes
+How to start the calculator application on Dan's Android phone
+1. Start you mobile phone and enter your pin to login
+1. Swipe upwards to view the secondary page of application icons
+1. Locate the calculator icon in the upper right of the screen
+1. Press this icon to start the calculator application
