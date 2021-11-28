@@ -63,10 +63,16 @@ How to start the calculator application on Dan's Android phone
 - reference
 
 # Section 6 - 12 Principles of Technical Writing
-Decide whom are you writing for (target audience)
-Identify user information needs
-Decide how you are going to address end user (style guide)
-Decide which deliverables to create (different deliverables for different end users, Getting Started, Quick Start, dev docs, admin docs)
+1. Decide whom are you writing for (target audience)
+1. Identify user information needs
+1. Decide how you are going to address end user (style guide)
+1. Decide which deliverables to create (different deliverables for different end users, Getting Started, Quick Start, dev docs, admin docs)
+1. Decide which tools to use (each tool has strengths/weaknesses, make sure you can scale, use DITA)
+1. Decide on the structure of you content (this is steered by the user experience, often software documentation is integrated right into the software itself)
+1. Decide which information channel to use (HTML format to be searchable, video content, infographics, sometimes the software docs are gated)
+1. Write the documentation
+
+
 
 
 
