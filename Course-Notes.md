@@ -61,3 +61,20 @@ How to start the calculator application on Dan's Android phone
 - concept
 - task
 - reference
+
+# Section 6 - 12 Principles of Technical Writing
+Decide whom are you writing for (target audience)
+Identify user information needs
+Decide how you are going to address end user (style guide)
+Decide which deliverables to create (different deliverables for different end users, Getting Started, Quick Start, dev docs, admin docs)
+
+
+
+
+
+
+
+
+
+
+
