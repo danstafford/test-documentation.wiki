@@ -72,6 +72,9 @@ How to start the calculator application on Dan's Android phone
 1. Decide which information channel to use (HTML format to be searchable, video content, infographics, sometimes the software docs are gated)
 1. Write the documentation
 1. Use images and video when appropriate
+1. Publish the first version
+1. Collect feedback and improve
+1. Repeat
 
 
 
