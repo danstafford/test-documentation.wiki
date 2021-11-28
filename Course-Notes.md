@@ -71,6 +71,8 @@ How to start the calculator application on Dan's Android phone
 1. Decide on the structure of you content (this is steered by the user experience, often software documentation is integrated right into the software itself)
 1. Decide which information channel to use (HTML format to be searchable, video content, infographics, sometimes the software docs are gated)
 1. Write the documentation
+1. Use images and video when appropriate
+
 
 
 
