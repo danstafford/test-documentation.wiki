@@ -1,6 +1,6 @@
 These are the course notes for _Technical Writing: How to Write Software Documentation_
 
-# Section 1 Notes
+# Section 1 - Getting Started with Technical Writing
 
 ## Similar job titles
 * Technical Writer
