@@ -85,6 +85,10 @@ How to start the calculator application on Dan's Android phone
 1. Fact
 1. Structure
 1. Classification
+## The 3 Main DITA Information Types
+1. Concept
+1. Task
+1. Reference
 
 
 
