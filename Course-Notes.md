@@ -101,6 +101,7 @@ Information Architecture in DITA
 * micro text used to construct information
 * specific linking strategies, define rules, auto-generate links
 * filter and flag content based on conditions to produce tailored content or profiles
+* taxonomy and metadata 
 
 
 
