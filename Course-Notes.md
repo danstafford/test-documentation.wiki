@@ -103,7 +103,7 @@ Information Architecture in DITA
 * filter and flag content based on conditions to produce tailored content or profiles
 * taxonomy and metadata 
 
-
+DITA XML uses the _.ditamap_ extension
 
 
 
