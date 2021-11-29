@@ -8,6 +8,7 @@ These are the course notes for _Technical Writing: How to Write Software Documen
 * Information Architect
 * Business Analyst
 * Support Specialist
+* Information Developer
 
 ## Two types of documentation:
 1. Functional
@@ -104,9 +105,11 @@ How to start the calculator application on Dan's Android phone
 * taxonomy and metadata 
 
 ## Oxygen Notes
-* DITA XML uses the _.ditamap_ extension
-* DITA topics use the _.dita_ extension
-The map contains the .dita files
+* DITA XML uses the _.ditamap_ extension and has topics use the _.dita_ extension. The map contains the .dita files. It is like a table of contents.
+
+# Section 8 - Graphics in Software Documentation
+
+
 
 
 
