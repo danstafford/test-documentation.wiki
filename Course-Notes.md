@@ -85,10 +85,10 @@ How to start the calculator application on Dan's Android phone
 1. Fact
 1. Structure
 1. Classification
-## The 3 Main DITA Information Types
-1. Concept
-1. Task
-1. Reference
+## 3 Main DITA Information Types
+1. Concept - answers "What is.." questions, background info, examples
+1. Task - answers "How do I..?", knowledge of concept is assumed, specific singular task
+1. Reference - suitable for bibliographies, catalogues, list of recipe ingredients, often displayed in a table 
 
 
 
