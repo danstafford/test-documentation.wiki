@@ -90,22 +90,23 @@ How to start the calculator application on Dan's Android phone
 1. [Task](https://github.com/danstafford/test-documentation/wiki/Information-Types#task) - answers "How do I..?", knowledge of concept is assumed, specific singular task
 1. [Reference](https://github.com/danstafford/test-documentation/wiki/Information-Types#reference) - suitable for bibliographies, catalogues, list of recipe ingredients, often displayed in a table 
 
-Authoring in DITA
+## Authoring in DITA
 * allows modular and reusable content
 * has strict rules in writing the content
 * deliverables are organized with maps outside of the topic
 * write in a way where you are not expecting other content to exist (context-free)
 
-Information Architecture in DITA
+## Information Architecture in DITA
 * different levels of content reuse - deliverables, map, topic, topic element (like DRY in programming)
 * micro text used to construct information
 * specific linking strategies, define rules, auto-generate links
 * filter and flag content based on conditions to produce tailored content or profiles
 * taxonomy and metadata 
 
-DITA XML uses the _.ditamap_ extension
-DITA topics use the _.dita_ extension
-
+## Oxygen Notes
+* DITA XML uses the _.ditamap_ extension
+* DITA topics use the _.dita_ extension
+The map contains the .dita files
 
 
 
