@@ -76,6 +76,15 @@ How to start the calculator application on Dan's Android phone
 1. Collect feedback and improve
 1. Repeat
 
+# Section 7 - DITA
+## 7 Common Information Types
+1. Concept
+1. Procedure
+1. Process
+1. Principle
+1. Fact
+1. Structure
+1. Classification
 
 
 
