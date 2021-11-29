@@ -104,6 +104,8 @@ Information Architecture in DITA
 * taxonomy and metadata 
 
 DITA XML uses the _.ditamap_ extension
+DITA topics use the _.dita_ extension
+
 
 
 
