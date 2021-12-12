@@ -115,6 +115,12 @@ How to start the calculator application on Dan's Android phone
 
 There are many graphics tools, here are a few: MS PP, Google Slides, app.daigrams.net, easel.ly, canva.com
 
+# Section 9 - Information Architecture
+
+
+
+
+
 
 
 
