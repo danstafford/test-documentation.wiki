@@ -108,10 +108,17 @@ How to start the calculator application on Dan's Android phone
 * DITA XML uses the _.ditamap_ extension and has topics use the _.dita_ extension. The map contains the .dita files. It is like a table of contents.
 
 # Section 8 - Graphics in Software Documentation
-## 2 Types of Graphics
+## Types of Graphics
 * Process graphics - go through steps, arrive at results
 * Architectural graphics - shows how a system is working
-* Also there are infographics
+* Also there are infographics - high-level overview, there are templates for these, make sure accessible, consistent styling, translation ready
+
+There are many graphics tools, here are a few: MS PP, Google Slides, app.daigrams.net, easel.ly, canva.com
+
+
+
+
+
 
 
 
