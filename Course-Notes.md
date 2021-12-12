@@ -116,11 +116,14 @@ How to start the calculator application on Dan's Android phone
 There are many graphics tools, here are a few: MS PP, Google Slides, app.daigrams.net, easel.ly, canva.com
 
 # Section 9 - Information Architecture
-Thinking Pattens
+## Thinking Pattens
 * Target Users
 * Consumption Patterns
 * Product Standards
 * Update Cycles
+
+## Metadata
+[Dublin Core](https://www.dublincore.org/resources/metadata-basics/) is a ISO Standard for taxonomy
 
 
 
