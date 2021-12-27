@@ -134,12 +134,14 @@ Have a Standards and Guidelines outlining how to structure the content, it's sty
 * avoid redundancies
 * use visual aids
 
-## Targeting Content for Users - Know your target persona
+## Targeting Content for Users - Know your target user
 Examples
 * Administrators
 * Devs
 * End-users
 * Consultants
+
+Be aware of delivery channels
 
 
 
