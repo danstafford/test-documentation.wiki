@@ -125,6 +125,16 @@ There are many graphics tools, here are a few: MS PP, Google Slides, app.daigram
 ## Metadata
 [Dublin Core](https://www.dublincore.org/resources/metadata-basics/) is a ISO Standard for taxonomy
 
+# Section 10 - Bonus Material
+Have a Standards and Guidelines outlining how to structure the content, it's styling, etc.  
+## In general
+* write simply
+* use short sentences
+* have precise and concise text
+* avoid redundancies
+* use visual aids
+
+
 
 
 
