@@ -155,7 +155,7 @@ Be aware of delivery channels (printed document, laptop, mobile, etc.)
 * Coordinate with a team
 
 # Section 11 - Bonus Material: Quality in Software Documentation
-11 Aspects of quality in software documentation survey
+## 11 Aspects of quality in software documentation
 1. Appropriate tone
 1. Searchable
 1. Helpful
@@ -167,6 +167,8 @@ Be aware of delivery channels (printed document, laptop, mobile, etc.)
 1. Accessible
 1. Reliable
 1. Grammatically Correct
+
+What about concise and precise?
 
 
 
