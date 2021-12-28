@@ -141,8 +141,18 @@ Examples
 * End-users
 * Consultants
 
-Be aware of delivery channels
+Be aware of delivery channels (printed document, laptop, mobile, etc.)
 
+## Structured Writing
+* River Raft Concept
+* Stop Concept
+
+## Why use Structured Writing?
+* Organized content
+* Maintainable
+* Reusable
+* Easily targeted to audience
+* Coordinate with a team
 
 
 
