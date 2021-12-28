@@ -145,7 +145,7 @@ Be aware of delivery channels (printed document, laptop, mobile, etc.)
 
 ## Structured Writing
 * River Raft Concept
-* Stop Concept
+* STOP (Sequential Thematic Organization of Publications) Concept
 
 ## Why use Structured Writing?
 * Organized content
@@ -153,6 +153,8 @@ Be aware of delivery channels (printed document, laptop, mobile, etc.)
 * Reusable
 * Easily targeted to audience
 * Coordinate with a team
+
+
 
 
 
