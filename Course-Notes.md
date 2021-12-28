@@ -155,7 +155,18 @@ Be aware of delivery channels (printed document, laptop, mobile, etc.)
 * Coordinate with a team
 
 # Section 11 - Bonus Material: Quality in Software Documentation
-
+11 Aspects of quality in software documentation survey
+1. Appropriate tone
+1. Searchable
+1. Helpful
+1. Comprehensive
+1. Useable
+1. Visual
+1. Readable
+1. Translatable and localization friendly
+1. Accessible
+1. Reliable
+1. Grammatically Correct
 
 
 
